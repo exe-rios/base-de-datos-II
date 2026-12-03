@@ -1,4 +1,4 @@
-# Base de Datos II — Diseño y Programación Relacional (PostgreSQL)
+#  Diseño y Programación Relacional (PostgreSQL)
 
 Trabajo práctico integrador de diseño, implementación y administración de una base de datos relacional en **PostgreSQL / PL/pgSQL** para la Tecnicatura Superior en Desarrollo de Software (**ITEC El Molino**).
 
